@@ -6,5 +6,6 @@ Osman "önerileri yap" deyince açık maddeler sırayla yapılır, bitenler "Yap
 Format: `- [ ] YYYY-AA-GG · [eksik|hata|risk|ozellik|iyilestirme] açıklama (neden / nerede)`
 
 ## Açık
+- [ ] 2026-12-23 · [hata] Instagram cekimi calismiyor (0 gonderi; notlara gore 24 Eyl den beri), gorev basarili gorunuyor; bulut rutini de ayni bos isi yapiyor
 
 ## Yapıldı
